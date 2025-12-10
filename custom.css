@@ -1,0 +1,68 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFF8FB;
+    color: #555;
+    line-height: 1.7;
+    padding-top: 75px;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+    color: #D16E8D;
+}
+
+#mainNav {
+    background-color: #D16E8D !important;
+}
+
+.navbar-brand, 
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+
+.hero-section {
+    background: linear-gradient(to bottom right, #F8CBD8, #FCE5EC);
+    min-height: 55vh;
+    padding: 120px 0;
+}
+
+.hero-section h1 {
+    color: #B44767;
+}
+
+section {
+    padding: 60px 0;
+}
+
+.bg-light {
+    background-color: #FBEFF4 !important;
+}
+
+.about-image {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 25px auto;
+    border-radius: 25px;
+    box-shadow: 0 6px 16px rgba(209, 110, 141, 0.15);
+    object-fit: cover;
+}
+
+.section-image {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 25px auto;
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    object-fit: cover;
+}
+
+footer {
+    background-color: #D16E8D;
+    color: white;
+    text-align: center;
+    padding: 18px 0;
+}
